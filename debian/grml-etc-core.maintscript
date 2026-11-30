@@ -4,3 +4,4 @@ rm_conffile /etc/network/interfaces.examples 0.19.20~
 rm_conffile /etc/grml/sysexits-sh 0.21.1~
 rm_conffile /etc/skel/.hgrc 0.21.1~
 rm_conffile /etc/grml_nocolors 0.21.1~
+rm_conffile /etc/minimal-shellrc 0.21.1~
