@@ -833,7 +833,8 @@ zle -N slash-backward-kill-word
 zstyle ':acceptline:*' rehash true
 
 function Accept-Line () {
-    setopt localoptions noksharrays
+    emulate -L zsh
+    setopt noksharrays
     local -a subs
     local -xi aldone
     local sub
@@ -868,6 +869,7 @@ function Accept-Line-getdefault () {
 }
 
 function Accept-Line-HandleContext () {
+    emulate -L zsh
     zle Accept-Line
 
     default_action=$(Accept-Line-getdefault)
@@ -877,6 +879,7 @@ function Accept-Line-HandleContext () {
 
 function accept-line () {
     setopt localoptions noksharrays
+    unsetopt errexit
     local -a cmdline
     local -x alcontext
     local buf com fname format msg default_action
