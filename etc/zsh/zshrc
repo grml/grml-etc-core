@@ -701,6 +701,8 @@ function grmlcomp () {
     else
         # try to be smart about when to use what completer...
         setopt correct
+        # never offer completion functions (_git for git) as corrections
+        CORRECT_IGNORE=${CORRECT_IGNORE:-_*}
         zstyle -e ':completion:*' completer '
             if [[ $_last_try != "$HISTNO$BUFFER$CURSOR" ]] ; then
                 _last_try="$HISTNO$BUFFER$CURSOR"
