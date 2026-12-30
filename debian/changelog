@@ -1,3 +1,10 @@
+grml-etc-core (0.21.2) grml-testing; urgency=medium
+
+  [ h8d13 ]
+  * [e038f2e] zshrc: do not offer completion functions as corrections
+
+ -- Michael Prokop <mika@grml.org>  Wed, 30 Dec 2026 22:07:32 +0100
+
 grml-etc-core (0.21.1) grml-testing; urgency=medium
 
   * [26ef966] Drop minimal-shell
